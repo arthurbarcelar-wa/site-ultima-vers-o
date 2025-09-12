@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(31, 185, 126);
+    color: white;
+    text-align: center;
+    font-size: 1.2rem;
+}       
+
+nav{
+    margin-right: 8px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+a:hover{
+    transition: ease;
+    transition-duration: 1.s;
+    background-color: rgb(238, 235, 63);
+    padding: 0px 4px;
+    border-radius: 4px;
+}
+a:active{
+    transition: ease;
+    transition-duration: 1.s;
+    background-color: rgb(54, 187, 240);
+    padding: 0px 4px;
+    border-radius: 4px;
+}
+
+
+.Foto-robo img{
+    width: 400px;
+    height: 340px;
+    border-radius: 16px;
+}
+.Video-robo{
+    width: 340px;
+    height: 340px;
+    border-radius: 16px;
+}
